@@ -1,0 +1,1 @@
+US28 - Employee: Navigate through the system menu. Each menu option opens its corresponding page.
