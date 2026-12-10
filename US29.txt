@@ -1,0 +1,1 @@
+US29 - Manager: Navigate through the system menu. Each menu option opens its corresponding page.

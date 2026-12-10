@@ -1,0 +1,1 @@
+US32 - Manager: Keep an active session until timeout or logout. The session remains active until logout or timeout.
