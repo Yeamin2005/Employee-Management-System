@@ -1,0 +1,5 @@
+US53 - Manager: Approve and forward a leave request to HR
+Assigned to: Araf Ehsan Ninad
+
+User Story: As a Manager, I want to approve and forward a leave request to HR so that the request can proceed to HR.
+Acceptance Criteria: The approved request is forwarded to HR.
