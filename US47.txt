@@ -1,0 +1,5 @@
+US47 - Employee: Submit a leave application with dates
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an Employee, I want to submit a leave application with dates so that my manager can review my leave request.
+Acceptance Criteria: Valid dates and required information are submitted.

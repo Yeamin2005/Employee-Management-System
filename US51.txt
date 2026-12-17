@@ -1,0 +1,5 @@
+US51 - Employee: Cancel a pending leave application
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an Employee, I want to cancel a pending leave application so that I can withdraw an unnecessary request.
+Acceptance Criteria: The pending request status changes to cancelled.
