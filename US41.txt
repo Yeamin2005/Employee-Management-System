@@ -1,0 +1,5 @@
+US41 - HR: Terminate an employee account
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an HR, I want to terminate an employee account so that I can manage employees who leave the organization.
+Acceptance Criteria: The account is marked terminated and login is disabled.

@@ -1,0 +1,5 @@
+US44 - HR: View active and inactive employees
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an HR, I want to view active and inactive employees so that I can monitor account statuses.
+Acceptance Criteria: Records are displayed according to their status.
