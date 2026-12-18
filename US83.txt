@@ -1,0 +1,5 @@
+US83 - Employee: Receive notifications about important activities
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As an Employee, I want to receive notifications about important activities so that I remain informed about system updates.
+Acceptance Criteria: Relevant notifications appear after system events.

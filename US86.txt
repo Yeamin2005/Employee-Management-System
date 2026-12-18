@@ -1,0 +1,5 @@
+US86 - Employee: View notification history
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As an Employee, I want to view notification history so that I can review previous notifications.
+Acceptance Criteria: Notifications are displayed with dates and details.
