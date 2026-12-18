@@ -1,0 +1,5 @@
+US92 - HR: View total employee count
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As an HR, I want to view total employee count so that I can monitor organizational information.
+Acceptance Criteria: The dashboard displays the correct employee count.

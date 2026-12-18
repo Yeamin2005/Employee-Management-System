@@ -1,0 +1,5 @@
+US96 - System: Automatically record important user activities
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As a System, I want to automatically record important user activities so that the organization can maintain accountability.
+Acceptance Criteria: Important create, update, delete and login events are recorded.

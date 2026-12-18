@@ -1,0 +1,5 @@
+US93 - Manager: View team task summary
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As a Manager, I want to view team task summary so that I can monitor team performance.
+Acceptance Criteria: The dashboard displays task status summaries.
