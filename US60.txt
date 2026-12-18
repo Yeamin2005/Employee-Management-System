@@ -1,0 +1,1 @@
+US60 - Manager: Assign a task to an employee. The selected employee receives the task.

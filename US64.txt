@@ -1,0 +1,1 @@
+US64 - Manager: View all tasks assigned to the team. Team tasks are displayed with their statuses.

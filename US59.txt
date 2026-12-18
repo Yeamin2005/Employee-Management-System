@@ -1,0 +1,1 @@
+US59 - Manager: Create a new task. The task title and description are saved.
