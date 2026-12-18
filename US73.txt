@@ -1,0 +1,1 @@
+US73 - HR: View personal profile. Name, email, department and role are displayed.
