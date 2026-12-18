@@ -1,0 +1,1 @@
+US67 - Employee: Reject an assigned task with a reason. The rejection reason is recorded, and the manager is notified.

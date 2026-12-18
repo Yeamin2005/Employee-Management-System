@@ -1,0 +1,1 @@
+US70 - Manager: Review completed tasks. The system displays completed tasks and their details.

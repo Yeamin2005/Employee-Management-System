@@ -1,0 +1,1 @@
+US66 - Employee: Accept an assigned task. Task status changes to accepted.
