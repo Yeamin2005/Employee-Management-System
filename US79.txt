@@ -1,0 +1,5 @@
+US79 - HR: View employment details
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As an HR, I want to view employment details so that I can check my employment information.
+Acceptance Criteria: Designation, joining date and department are displayed.

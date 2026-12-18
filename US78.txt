@@ -1,0 +1,5 @@
+US78 - Manager: View employment details
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As a Manager, I want to view employment details so that I can check my employment information.
+Acceptance Criteria: Designation, joining date and department are displayed.
