@@ -1,0 +1,1 @@
+US71 - Employee: View personal profile. Name, email, department, and role are displayed.
