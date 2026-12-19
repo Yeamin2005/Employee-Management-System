@@ -1,0 +1,5 @@
+US91 - HR: Mark notifications as read
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As an HR, I want to mark notifications as read so that I can organize my notifications.
+Acceptance Criteria: The read notification status is updated.

@@ -1,0 +1,5 @@
+US88 - HR: View notification history
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As an HR, I want to view notification history so that I can review previous notifications.
+Acceptance Criteria: Notifications are displayed with dates and details.

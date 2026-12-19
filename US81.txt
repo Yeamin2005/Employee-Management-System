@@ -1,0 +1,5 @@
+US81 - Manager: View account status
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As a Manager, I want to view account status so that I know whether my account is active.
+Acceptance Criteria: The current account status is displayed.

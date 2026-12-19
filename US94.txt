@@ -1,0 +1,5 @@
+US94 - HR: Generate an employee management report
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As an HR, I want to generate an employee management report so that I can review employee information in a summarized format.
+Acceptance Criteria: A report is generated using employee records.

@@ -1,0 +1,5 @@
+US95 - HR: View the system audit log
+Assigned to: Md. Akibuzzaman Khandaker
+
+User Story: As an HR, I want to view the system audit log so that I can monitor important system activities.
+Acceptance Criteria: Records display the user, action and date.
