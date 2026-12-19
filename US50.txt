@@ -1,0 +1,5 @@
+US50 - Employee: View personal leave history
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an Employee, I want to view personal leave history so that I can track my leave history.
+Acceptance Criteria: Previous applications and statuses are displayed.

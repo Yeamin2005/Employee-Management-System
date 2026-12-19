@@ -1,0 +1,5 @@
+US43 - HR: Assign an employee to a department
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an HR, I want to assign an employee to a department so that I can organize employees by department.
+Acceptance Criteria: The selected department is saved in the employee record.

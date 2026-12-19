@@ -1,0 +1,5 @@
+US42 - HR: Promote an eligible employee to Manager
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an HR, I want to promote an eligible employee to Manager so that I can assign managerial responsibilities.
+Acceptance Criteria: The employee's role changes to Manager.

@@ -1,0 +1,5 @@
+US57 - Employee: Apply for promotion to Manager
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an Employee, I want to apply for promotion to Manager so that I can request career advancement.
+Acceptance Criteria: The promotion application is submitted successfully.

@@ -1,0 +1,5 @@
+US56 - HR: Give final leave approval or rejection and notify employee
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an HR, I want to give final leave approval or rejection and notify employee so that I can finalize leave decisions.
+Acceptance Criteria: Final status is updated and the employee is notified.

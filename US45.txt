@@ -1,0 +1,5 @@
+US45 - HR: View employee joining date and designation
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an HR, I want to view employee joining date and designation so that I can review employment information.
+Acceptance Criteria: The correct employment details are displayed.

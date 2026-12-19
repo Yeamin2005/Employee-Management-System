@@ -1,0 +1,5 @@
+US58 - HR: Finalize a promotion after managerial review
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an HR, I want to finalize a promotion after managerial review so that I can manage employee promotions.
+Acceptance Criteria: Approval updates the employee's role; rejection records a reason.

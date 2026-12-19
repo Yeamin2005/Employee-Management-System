@@ -1,0 +1,5 @@
+US46 - HR: Export employee records
+Assigned to: Araf Ehsan Ninad
+
+User Story: As an HR, I want to export employee records so that I can maintain an external copy of employee information.
+Acceptance Criteria: Employee records are exported in the selected supported format.
