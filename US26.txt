@@ -1,0 +1,1 @@
+US26 - Manager: Open a role-based dashboard. The correct role-based dashboard opens.
